@@ -13,6 +13,13 @@
 
 # Server Components
 
+## Data Fetching
+Client Components でデータを取得することは可能ですが、クライアントでデータを取得する特別な理由がない限り、Server Components でデータを取得することをお勧めします。データ取得をサーバーに移行すると、パフォーマンスと UX が向上します。
+
+## Passing props from Server to Client Components (Serialization)
+Server Components から Client Components に渡される props は、シリアライズ可能である必要があります。これは、関数、日付などの値を Client Components に直接渡すことができないということです。
+
+
 
 # Client Components
 
