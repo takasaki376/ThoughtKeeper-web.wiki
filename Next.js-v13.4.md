@@ -1,4 +1,4 @@
-# 比較
+# Server Components and Client Components
 
 | 実行したいこと | Server Components | Client Components |
 | :--- | :--- | :--- |
@@ -11,7 +11,7 @@
 | ブラウザAPIの利用 | ❌ | ⭕ |
 | クラスコンポーネントの使用 | ❌ | ⭕ |
 
-# Server Components
+
 
 ## Data Fetching
 Client Components でデータを取得することは可能ですが、クライアントでデータを取得する特別な理由がない限り、Server Components でデータを取得することをお勧めします。データ取得をサーバーに移行すると、パフォーマンスと UX が向上します。
@@ -20,7 +20,10 @@ Client Components でデータを取得することは可能ですが、クラ�
 Server Components から Client Components に渡される props は、シリアライズ可能である必要があります。これは、関数、日付などの値を Client Components に直接渡すことができないということです。
 
 
-
-# Client Components
-
 ## [useRouter](https://nextjs.org/docs/app/api-reference/functions/use-router#userouter)
+
+# Nested layout
+
+# Dynamic segment + genereatStaticParams
+
+# Streeaming HTML
